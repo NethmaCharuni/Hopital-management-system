@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prescriptions | UnityCare Hospital</title>
+  <link rel="stylesheet" href="css/prescriptions.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="logo">UnityCare Hospital</div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="my-appointments.html">Appointments</a></li>
+        <li><a href="medical-reports.html">Reports</a></li>
+        <li><a href="prescription.html" class="active">Prescriptions</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="logout.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay">
+      <h1>My Prescriptions</h1>
+      <p>View, download, and keep track of your prescriptions issued by your doctors 💊</p>
+    </div>
+  </section>
+
+  <!-- Filter/Search Section -->
+  <section class="filter-section">
+    <input type="text" id="searchInput" placeholder="🔍 Search by medication or doctor">
+    <select id="doctorFilter">
+      <option value="all">All Doctors</option>
+      <option value="Dr. Nimal Perera">Dr. Nimal Perera</option>
+      <option value="Dr. Hansika Fernando">Dr. Hansika Fernando</option>
+      <option value="Dr. Menaka Jayawardena">Dr. Menaka Jayawardena</option>
+    </select>
+    <input type="date" id="dateFilter">
+  </section>
+
+  <!-- Prescriptions Section -->
+  <section class="prescriptions-section" id="prescriptionsContainer">
+    <!-- JS will populate prescriptions here -->
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 UnityCare Hospital | All Rights Reserved</p>
+  </footer>
+
+  <script src="js/prescriptions.js"></script>
+</body>
+</html>

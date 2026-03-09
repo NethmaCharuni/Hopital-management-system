@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard | UnityCare Hospital</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="logo">UnityCare Hospital</div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="book-appointment.html">Appointments</a></li>
+        <li><a href="medical-reports.html">Reports</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="logout.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="hero-text">
+        <h1>Welcome, <span id="patientName">Patient</span> 👋</h1>
+        <p>Your health information & appointments in one place.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section class="dashboard">
+    <div class="container">
+      <div class="card" onclick="openPage('profile.html')">
+        <img src="https://static.vecteezy.com/system/resources/previews/036/885/313/original/blue-profile-icon-free-png.png" alt="Profile">
+        <h3>Profile Information</h3>
+        <p>View & update your personal details.</p>
+      </div>
+
+      <div class="card" onclick="openPage('my-appointments.html')">
+        <img src="https://www.nicepng.com/png/detail/360-3605155_img-appointment-icon.png" alt="Appointments">
+        <h3>My Appointments</h3>
+        <p>Check your booked and past appointments.</p>
+      </div>
+
+      <div class="card" onclick="openPage('medical-reports.html')">
+        <img src="https://www.pinclipart.com/picdir/big/444-4448260_standards-auditing-report-icon-png-clipart.png" alt="Reports">
+        <h3>Medical Reports</h3>
+        <p>Access your uploaded lab & scan reports.</p>
+      </div>
+
+      <div class="card" onclick="openPage('prescription.html')">
+        <img src="https://cdn-icons-png.flaticon.com/512/9310/9310278.png" alt="Prescription">
+        <h3>Prescriptions</h3>
+        <p>Review your doctor prescriptions anytime.</p>
+      </div>
+
+      <div class="card" onclick="openPage('online-payments.html')">
+        <img src="https://as1.ftcdn.net/v2/jpg/05/19/16/38/1000_F_519163846_ggMv74dIvkoSLXoTagIEfQYMKol2K5P6.jpg" alt="Payments">
+        <h3>Online Payments</h3>
+        <p>Pay hospital bills safely online.</p>
+      </div>
+
+      <div class="card" onclick="openPage('feedback-ratings.html')">
+        <img src="https://img.freepik.com/premium-vector/feedback-icon_933463-75021.jpg" alt="Feedback">
+        <h3>Feedback & Ratings</h3>
+        <p>Share your experience with our doctors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 UnityCare Hospital | All Rights Reserved</p>
+  </footer>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
